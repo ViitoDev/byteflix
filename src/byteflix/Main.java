@@ -1,7 +1,9 @@
 package byteflix;
 
+import byteflix.models.Episode;
 import byteflix.models.Movie;
 import byteflix.models.Serie;
+import byteflix.services.RecomendationFilter;
 import byteflix.services.TimeCalculator;
 
 public class Main {
@@ -10,7 +12,6 @@ public class Main {
         movie1.setName("Avengers: Endgame");
         movie1.setReleaseYear(2019);
         movie1.avaluate(10);
-        movie1.avaluate(5);
 
         movie1.showMovie();
         System.out.println("Average rating: " + movie1.showRatingMedia());
@@ -43,5 +44,13 @@ public class Main {
         calculator.timerInclude(serie1);
         calculator.timerInclude(serie2);
         System.out.println("Total screen time: " + calculator.getTimer() + " minutes");
+
+        RecomendationFilter filter = new RecomendationFilter();
+        filter.filter(movie1);
+
+        Episode episode = new Episode();
+        episode.setNumber(1);
+        episode.setSerie(serie1);
+        episode.setTotalViews(100);
     }
 }

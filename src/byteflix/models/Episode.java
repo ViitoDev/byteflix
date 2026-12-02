@@ -1,9 +1,20 @@
 package byteflix.models;
 
-public class Episode {
+import byteflix.services.Classify;
+
+public class Episode implements Classify {
     private int number;
     private String name;
     private Serie serie;
+    private int totalViews;
+
+    public int getTotalViews() {
+        return totalViews;
+    }
+
+    public void setTotalViews(int totalViews) {
+        this.totalViews = totalViews;
+    }
 
     public int getNumber() {
         return number;
@@ -27,5 +38,14 @@ public class Episode {
 
     public void setSerie(Serie serie) {
         this.serie = serie;
+    }
+
+    @Override
+    public int getClassify() {
+        if(totalViews > 100){
+            return 4;
+        } else {
+            return 2;
+        }
     }
 }

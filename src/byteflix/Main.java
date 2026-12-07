@@ -10,14 +10,12 @@ import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
-        Movie movie1 = new Movie();
-        movie1.setName("Avengers: Endgame");
+        Movie movie1 = new Movie("Avengers: Endgame");
         movie1.setReleaseYear(2019);
         movie1.avaluate(10);
         movie1.showMovie();
 
-        Movie movie2 = new Movie();
-        movie2.setName("Clayface");
+        Movie movie2 = new Movie("Clayface");
         movie2.setReleaseYear(2026);
         movie2.avaluate(10);
 

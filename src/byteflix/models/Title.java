@@ -8,6 +8,30 @@ public class Title {
     private int totalRating;
     int screenTime;
 
+    public int getReleaseYear() {
+        return releaseYear;
+    }
+
+    public boolean isPlanIncluded() {
+        return planIncluded;
+    }
+
+    public void setPlanIncluded(boolean planIncluded) {
+        this.planIncluded = planIncluded;
+    }
+
+    public double getRatings() {
+        return ratings;
+    }
+
+    public void setRatings(double ratings) {
+        this.ratings = ratings;
+    }
+
+    public void setTotalRating(int totalRating) {
+        this.totalRating = totalRating;
+    }
+
     public String getName() {
         return name;
     }

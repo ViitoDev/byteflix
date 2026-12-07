@@ -65,5 +65,7 @@ public class Main {
         movieList.add(movie2);
         System.out.println("List size: " + movieList.size());
         System.out.println("First movie: " + movieList.get(0).getName());
+        System.out.println(movieList);
+        System.out.println("toString movie: " + movieList.get(0).toString());
     }
 }

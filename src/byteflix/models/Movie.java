@@ -17,4 +17,9 @@ public class Movie extends Title implements Classify {
     public int getClassify() {
         return (int) getTotalRating() / 2;
     }
+
+    @Override
+    public String toString() {
+        return "Filme: " + this.getName() + " (" + this.getReleaseYear() + ")";
+    }
 }

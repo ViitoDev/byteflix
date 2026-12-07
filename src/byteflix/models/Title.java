@@ -8,6 +8,10 @@ public class Title {
     private int totalRating;
     int screenTime;
 
+    public String getName() {
+        return name;
+    }
+
     public int getTotalRating() {
         return totalRating;
     }

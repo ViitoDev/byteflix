@@ -1,4 +1,4 @@
-package byteflix;
+package byteflix.main;
 
 import byteflix.models.Episode;
 import byteflix.models.Movie;

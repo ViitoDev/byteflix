@@ -1,0 +1,34 @@
+package byteflix.main;
+
+import byteflix.models.Movie;
+import byteflix.models.Serie;
+import byteflix.models.Title;
+
+import java.util.ArrayList;
+
+public class MainWithLists {
+    public static void main(String[] args) {
+        Movie movie1 = new Movie("Avengers: Endgame", 2019);
+        movie1.avaluate(9);
+
+        Movie movie2 = new Movie("Clayface", 2026);
+        movie2.avaluate(6);
+
+        var movie3 = new Movie("Interstellar", 2014);
+        movie3.avaluate(10);
+
+        Serie serie1 = new Serie("Lost", 2004);
+
+        ArrayList<Title> list = new ArrayList<>();
+        list.add(movie3);
+        list.add(movie1);
+        list.add(movie2);
+        list.add(serie1);
+
+        for(Title item : list){
+            System.out.println(item.getName());
+            Movie movie = (Movie) item;
+            System.out.println("Classify: " + movie.showRatingMedia() + "\n");
+        }
+    }
+}

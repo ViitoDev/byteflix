@@ -5,9 +5,10 @@ import byteflix.services.Classify;
 public class Movie extends Title implements Classify {
     private String director;
 
-    public Movie(String name) {
-        this.setName(name);
+    public Movie(String name, int releaseYear) {
+        super(name, releaseYear);
     }
+
 
     public String getDirector() {
         return director;

@@ -10,21 +10,16 @@ import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
-        Movie movie1 = new Movie("Avengers: Endgame");
-        movie1.setReleaseYear(2019);
+        Movie movie1 = new Movie("Avengers: Endgame", 2019);
         movie1.avaluate(10);
-        movie1.showMovie();
 
-        Movie movie2 = new Movie("Clayface");
-        movie2.setReleaseYear(2026);
+        Movie movie2 = new Movie("Clayface", 2026);
         movie2.avaluate(10);
 
         System.out.println("Average rating: " + movie1.showRatingMedia());
         System.out.println("Total ratings: " + movie1.getTotalRating());
 
-        Serie serie1 = new Serie();
-        serie1.setName("Lost");
-        serie1.setReleaseYear(2004);
+        Serie serie1 = new Serie("Lost", 2004);
         serie1.setSeasons(6);
         serie1.setSeasonEpisodes(20);
         serie1.setMinutesPerEpisode(45);
@@ -32,9 +27,7 @@ public class Main {
         serie1.showMovie();
         System.out.println("Screen time to binge: " + serie1.getScreenTime() + " minutes");
 
-        Serie serie2 = new Serie();
-        serie2.setName("Breaking Bad");
-        serie2.setReleaseYear(2008);
+        Serie serie2 = new Serie("Breaking Bad", 2008);
         serie2.setSeasons(5);
         serie2.setSeasonEpisodes(12);
         serie2.setMinutesPerEpisode(47);

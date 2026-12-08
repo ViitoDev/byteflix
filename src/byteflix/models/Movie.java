@@ -20,7 +20,7 @@ public class Movie extends Title implements Classify {
 
     @Override
     public int getClassify() {
-        return (int) getTotalRating() / 2;
+        return (int) showRatingMedia() / 2;
     }
 
     @Override

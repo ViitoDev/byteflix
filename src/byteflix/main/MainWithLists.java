@@ -27,8 +27,9 @@ public class MainWithLists {
 
         for(Title item : list){
             System.out.println(item.getName());
-            Movie movie = (Movie) item;
-            System.out.println("Classify: " + movie.showRatingMedia() + "\n");
+            if (item instanceof Movie movie && movie.getClassify() > 2) {
+                System.out.println("Classify: " + movie.getClassify());
+            }
         }
     }
 }

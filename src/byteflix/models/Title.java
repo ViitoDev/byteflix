@@ -1,6 +1,6 @@
 package byteflix.models;
 
-public class Title {
+public class Title implements Comparable<Title>{
     public String name;
     int releaseYear;
     boolean planIncluded;
@@ -73,5 +73,10 @@ public class Title {
 
     public double showRatingMedia (){
         return ratings / totalRating;
+    }
+
+    @Override
+    public int compareTo(Title otherTitle) {
+        return this.getName().compareTo(otherTitle.getName());
     }
 }

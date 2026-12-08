@@ -5,6 +5,7 @@ import byteflix.models.Serie;
 import byteflix.models.Title;
 
 import java.util.ArrayList;
+import java.util.Collections;
 
 public class MainWithLists {
     public static void main(String[] args) {
@@ -31,5 +32,9 @@ public class MainWithLists {
                 System.out.println("Classify: " + movie.getClassify());
             }
         }
+
+        Collections.sort(list);
+        System.out.println("Organized movies: ");
+        System.out.println(list);
     }
 }

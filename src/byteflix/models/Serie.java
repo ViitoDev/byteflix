@@ -46,4 +46,9 @@ public class Serie extends Title{
     public int getScreenTime() {
         return seasons * seasonEpisodes * minutesPerEpisode;
     }
+
+    @Override
+    public String toString() {
+        return  "Serie: " + getName() + " (" + getReleaseYear() + ")";
+    }
 }

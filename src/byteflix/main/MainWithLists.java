@@ -6,6 +6,7 @@ import byteflix.models.Title;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Comparator;
 
 public class MainWithLists {
     public static void main(String[] args) {
@@ -35,6 +36,12 @@ public class MainWithLists {
 
         Collections.sort(list);
         System.out.println("Organized movies: ");
+        System.out.println(list);
+
+        System.out.println();
+
+        list.sort(Comparator.comparing(Title::getReleaseYear));
+        System.out.println("Release Year organized movies: ");
         System.out.println(list);
     }
 }
